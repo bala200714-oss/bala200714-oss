@@ -1,40 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".58" stop-color="#fff2e9"/><stop offset="1" stop-color="#ffc18f"/></linearGradient>
- <radialGradient id="orange" cx="30%" cy="25%"><stop stop-color="#fff3e7"/><stop offset=".28" stop-color="#ffb16e"/><stop offset=".72" stop-color="#ff7927"/><stop offset="1" stop-color="#bd3f08"/></radialGradient>
- <radialGradient id="white"><stop stop-color="#fff"/><stop offset=".7" stop-color="#f4dccc"/><stop offset="1" stop-color="#d5a98d"/></radialGradient>
- <linearGradient id="orbit"><stop stop-color="#f97316"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#e85d0c"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
-</defs>
-<rect width="1200" height="440" rx="30" fill="url(#bg)"/>
-<circle cx="600" cy="210" r="180" fill="#fff" opacity=".22"/>
-<ellipse cx="185" cy="350" rx="110" ry="20" fill="#9c4318" opacity=".16" filter="url(#blur)"/>
-<ellipse cx="1010" cy="350" rx="110" ry="20" fill="#9c4318" opacity=".16" filter="url(#blur)"/>
-<g>
- <ellipse cx="190" cy="205" rx="120" ry="42" fill="none" stroke="url(#orbit)" stroke-width="10" transform="rotate(-30 190 205)">
-  <animateTransform attributeName="transform" type="rotate" from="-30 190 205" to="330 190 205" dur="18s" repeatCount="indefinite"/>
- </ellipse>
- <circle cx="190" cy="205" r="76" fill="url(#orange)"><animate attributeName="cy" values="205;187;205" dur="4s" repeatCount="indefinite"/></circle>
- <ellipse cx="1010" cy="205" rx="130" ry="45" fill="none" stroke="url(#orbit)" stroke-width="9" transform="rotate(28 1010 205)">
-  <animateTransform attributeName="transform" type="rotate" from="28 1010 205" to="-332 1010 205" dur="21s" repeatCount="indefinite"/>
- </ellipse>
- <circle cx="1010" cy="205" r="88" fill="url(#orange)"><animate attributeName="cy" values="205;222;205" dur="5s" repeatCount="indefinite"/></circle>
-</g>
-<g fill="url(#white)">
- <circle cx="330" cy="90" r="19"><animate attributeName="cy" values="90;73;90" dur="3.5s" repeatCount="indefinite"/></circle>
- <circle cx="865" cy="85" r="14"><animate attributeName="cy" values="85;102;85" dur="4s" repeatCount="indefinite"/></circle>
- <circle cx="330" cy="330" r="12"><animate attributeName="cy" values="330;314;330" dur="4.5s" repeatCount="indefinite"/></circle>
- <circle cx="875" cy="330" r="18"><animate attributeName="cy" values="330;348;330" dur="3.8s" repeatCount="indefinite"/></circle>
-</g>
-<g fill="#f97316">
- <circle cx="395" cy="135" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
- <circle cx="810" cy="300" r="5"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
- <path d="M600 55l6 15 15 6-15 6-6 15-6-15-15-6 15-6z"><animateTransform attributeName="transform" type="rotate" from="0 600 76" to="360 600 76" dur="14s" repeatCount="indefinite"/></path>
-</g>
-<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
- <text x="600" y="165" fill="#6b5142" font-size="17" font-weight="700" letter-spacing="7">HELLO, I'M</text>
- <text x="600" y="235" fill="#202124" font-size="66" font-weight="900" letter-spacing="-2">BALA MURALI</text>
- <text x="600" y="278" fill="#e7651c" font-size="17" font-weight="700" letter-spacing="3">CREATIVE DEVELOPER  ✳  FULL STACK ENGINEER</text>
- <text x="600" y="320" fill="#705b4d" font-size="14" letter-spacing="3">DESIGN  •  DEVELOP  •  EXPERIMENT</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#fff1df"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb15c"/>
+      <stop offset=".55" stop-color="#ff741f"/>
+      <stop offset="1" stop-color="#d94308"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="30%" cy="22%" r="75%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset=".25" stop-color="#ffd2a3" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#f15b16" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <style>
+      .display { font-family: "Arial Black", "Trebuchet MS", sans-serif; font-weight: 900; letter-spacing: -5px; }
+      .small { font-family: "Trebuchet MS", Arial, sans-serif; letter-spacing: 5px; font-weight: 700; }
+      .orbit { fill: none; stroke: #f4772a; stroke-width: 2; stroke-opacity: .32; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="520" rx="30" fill="url(#bg)"/>
+  <path d="M0 390 C220 320 350 510 600 420 S980 310 1200 390 V520 H0Z" fill="#fff7ed"/>
+  <g opacity=".4" fill="#f5a05b">
+    <circle cx="80" cy="90" r="3"/><circle cx="190" cy="410" r="4"/><circle cx="1020" cy="80" r="3"/>
+    <circle cx="1110" cy="350" r="4"/><circle cx="760" cy="60" r="2"/><circle cx="560" cy="470" r="3"/>
+  </g>
+
+  <ellipse cx="890" cy="275" rx="230" ry="85" class="orbit" transform="rotate(-24 890 275)"/>
+  <ellipse cx="890" cy="275" rx="205" ry="120" class="orbit" transform="rotate(48 890 275)"/>
+  <ellipse cx="890" cy="275" rx="165" ry="150" class="orbit" transform="rotate(90 890 275)"/>
+
+  <g>
+    <circle cx="890" cy="265" r="112" fill="#e65b13" opacity=".16" filter="url(#shadow)"/>
+    <circle cx="890" cy="250" r="105" fill="url(#orange)"/>
+    <circle cx="890" cy="250" r="105" fill="url(#shine)"/>
+    <path d="M823 198 C850 156 911 147 949 183" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" opacity=".58"/>
+    <circle cx="1060" cy="185" r="20" fill="url(#orange)"/>
+    <circle cx="760" cy="355" r="13" fill="url(#orange)"/>
+    <circle cx="1012" cy="390" r="9" fill="#ff9a4a"/>
+    <circle cx="790" cy="120" r="7" fill="#ff9a4a"/>
+  </g>
+
+  <g transform="translate(78 104)">
+    <text x="0" y="0" class="small" font-size="18" fill="#e65b13">HELLO, WORLD — I'M</text>
+    <text x="-3" y="118" class="display" font-size="100" fill="#171717">BALA</text>
+    <text x="-3" y="212" class="display" font-size="82" fill="#171717">MURALI</text>
+    <rect x="4" y="245" width="80" height="7" rx="3.5" fill="#f4772a"/>
+    <text x="4" y="292" font-family="Trebuchet MS, Arial, sans-serif" font-size="23" fill="#49433e">CREATIVE DEVELOPER IN PROGRESS</text>
+    <text x="4" y="334" font-family="Trebuchet MS, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#8c8178">DESIGN  ·  CODE  ·  EXPERIMENT</text>
+  </g>
+
+  <g>
+    <circle cx="1060" cy="185" r="5" fill="#fff">
+      <animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="355" r="4" fill="#fff">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1012" cy="390" r="4" fill="#fff">
+      <animate attributeName="opacity" values="1;.3;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 890 250" to="360 890 250" dur="24s" repeatCount="indefinite"/>
+      <circle cx="890" cy="100" r="8" fill="#ff7a24"/>
+    </g>
+  </g>
 </svg>
