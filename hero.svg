@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".58" stop-color="#fff2e9"/><stop offset="1" stop-color="#ffc18f"/></linearGradient>
+ <radialGradient id="orange" cx="30%" cy="25%"><stop stop-color="#fff3e7"/><stop offset=".28" stop-color="#ffb16e"/><stop offset=".72" stop-color="#ff7927"/><stop offset="1" stop-color="#bd3f08"/></radialGradient>
+ <radialGradient id="white"><stop stop-color="#fff"/><stop offset=".7" stop-color="#f4dccc"/><stop offset="1" stop-color="#d5a98d"/></radialGradient>
+ <linearGradient id="orbit"><stop stop-color="#f97316"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#e85d0c"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="440" rx="30" fill="url(#bg)"/>
+<circle cx="600" cy="210" r="180" fill="#fff" opacity=".22"/>
+<ellipse cx="185" cy="350" rx="110" ry="20" fill="#9c4318" opacity=".16" filter="url(#blur)"/>
+<ellipse cx="1010" cy="350" rx="110" ry="20" fill="#9c4318" opacity=".16" filter="url(#blur)"/>
+<g>
+ <ellipse cx="190" cy="205" rx="120" ry="42" fill="none" stroke="url(#orbit)" stroke-width="10" transform="rotate(-30 190 205)">
+  <animateTransform attributeName="transform" type="rotate" from="-30 190 205" to="330 190 205" dur="18s" repeatCount="indefinite"/>
+ </ellipse>
+ <circle cx="190" cy="205" r="76" fill="url(#orange)"><animate attributeName="cy" values="205;187;205" dur="4s" repeatCount="indefinite"/></circle>
+ <ellipse cx="1010" cy="205" rx="130" ry="45" fill="none" stroke="url(#orbit)" stroke-width="9" transform="rotate(28 1010 205)">
+  <animateTransform attributeName="transform" type="rotate" from="28 1010 205" to="-332 1010 205" dur="21s" repeatCount="indefinite"/>
+ </ellipse>
+ <circle cx="1010" cy="205" r="88" fill="url(#orange)"><animate attributeName="cy" values="205;222;205" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="url(#white)">
+ <circle cx="330" cy="90" r="19"><animate attributeName="cy" values="90;73;90" dur="3.5s" repeatCount="indefinite"/></circle>
+ <circle cx="865" cy="85" r="14"><animate attributeName="cy" values="85;102;85" dur="4s" repeatCount="indefinite"/></circle>
+ <circle cx="330" cy="330" r="12"><animate attributeName="cy" values="330;314;330" dur="4.5s" repeatCount="indefinite"/></circle>
+ <circle cx="875" cy="330" r="18"><animate attributeName="cy" values="330;348;330" dur="3.8s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#f97316">
+ <circle cx="395" cy="135" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+ <circle cx="810" cy="300" r="5"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+ <path d="M600 55l6 15 15 6-15 6-6 15-6-15-15-6 15-6z"><animateTransform attributeName="transform" type="rotate" from="0 600 76" to="360 600 76" dur="14s" repeatCount="indefinite"/></path>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <text x="600" y="165" fill="#6b5142" font-size="17" font-weight="700" letter-spacing="7">HELLO, I'M</text>
+ <text x="600" y="235" fill="#202124" font-size="66" font-weight="900" letter-spacing="-2">BALA MURALI</text>
+ <text x="600" y="278" fill="#e7651c" font-size="17" font-weight="700" letter-spacing="3">CREATIVE DEVELOPER  ✳  FULL STACK ENGINEER</text>
+ <text x="600" y="320" fill="#705b4d" font-size="14" letter-spacing="3">DESIGN  •  DEVELOP  •  EXPERIMENT</text>
+</g>
+</svg>
