@@ -1,73 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fffdf8"/>
-      <stop offset="1" stop-color="#fff1df"/>
-    </linearGradient>
-    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffb15c"/>
-      <stop offset=".55" stop-color="#ff741f"/>
-      <stop offset="1" stop-color="#d94308"/>
-    </linearGradient>
-    <radialGradient id="shine" cx="30%" cy="22%" r="75%">
-      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
-      <stop offset=".25" stop-color="#ffd2a3" stop-opacity=".6"/>
-      <stop offset="1" stop-color="#f15b16" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <style>
-      .display { font-family: "Arial Black", "Trebuchet MS", sans-serif; font-weight: 900; letter-spacing: -5px; }
-      .small { font-family: "Trebuchet MS", Arial, sans-serif; letter-spacing: 5px; font-weight: 700; }
-      .orbit { fill: none; stroke: #f4772a; stroke-width: 2; stroke-opacity: .32; }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fffefa"/><stop offset="1" stop-color="#fff0df"/>
+  </linearGradient>
+  <linearGradient id="orange" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#ffd09a"/><stop offset=".32" stop-color="#ff9a45"/>
+    <stop offset=".7" stop-color="#f45b16"/><stop offset="1" stop-color="#bd3908"/>
+  </linearGradient>
+  <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ffe0bf"/>
+  </linearGradient>
+  <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+  <filter id="lift" x="-30%" y="-30%" width="160%" height="170%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/>
+    <feOffset dx="0" dy="7" result="off"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <style>
+    .groove { font-family: "Arial Rounded MT Bold", "Trebuchet MS", sans-serif; font-weight: 1000; letter-spacing: -7px; paint-order: stroke fill; }
+    .future { font-family: "Arial", sans-serif; font-weight: 900; letter-spacing: 5px; }
+    .micro { font-family: "Trebuchet MS", Arial, sans-serif; font-weight: 700; letter-spacing: 4px; }
+  </style>
+</defs>
 
-  <rect width="1200" height="520" rx="30" fill="url(#bg)"/>
-  <path d="M0 390 C220 320 350 510 600 420 S980 310 1200 390 V520 H0Z" fill="#fff7ed"/>
-  <g opacity=".4" fill="#f5a05b">
-    <circle cx="80" cy="90" r="3"/><circle cx="190" cy="410" r="4"/><circle cx="1020" cy="80" r="3"/>
-    <circle cx="1110" cy="350" r="4"/><circle cx="760" cy="60" r="2"/><circle cx="560" cy="470" r="3"/>
+<rect width="1200" height="560" rx="34" fill="url(#paper)"/>
+<path d="M0 430 C180 360 330 530 560 450 S940 350 1200 440 V560 H0Z" fill="#fff8ef"/>
+<g fill="#f4a05c" opacity=".5">
+  <circle cx="70" cy="80" r="4"/><circle cx="270" cy="450" r="3"/><circle cx="670" cy="70" r="3"/>
+  <circle cx="1100" cy="100" r="4"/><circle cx="1140" cy="420" r="3"/><circle cx="590" cy="510" r="3"/>
+</g>
+
+<g transform="translate(70 86)">
+  <text x="0" y="0" class="micro" font-size="16" fill="#e45a17">HELLO WORLD — I'M</text>
+
+  <!-- Custom layered lettering: chunky, bubbly, outlined and extruded for a groovy 3D feel -->
+  <g class="groove" font-size="112" filter="url(#lift)">
+    <text x="-3" y="145" fill="#a9360c" stroke="#a9360c" stroke-width="17" stroke-linejoin="round">BALA</text>
+    <text x="-3" y="135" fill="url(#orange)" stroke="#fffaf4" stroke-width="12" stroke-linejoin="round">BALA</text>
+    <text x="-3" y="135" fill="url(#orange)" stroke="#ed641e" stroke-width="2" stroke-linejoin="round">BALA</text>
+    <text x="2" y="111" fill="none" stroke="#fff2df" stroke-width="3" opacity=".95">BALA</text>
   </g>
 
-  <ellipse cx="890" cy="275" rx="230" ry="85" class="orbit" transform="rotate(-24 890 275)"/>
-  <ellipse cx="890" cy="275" rx="205" ry="120" class="orbit" transform="rotate(48 890 275)"/>
-  <ellipse cx="890" cy="275" rx="165" ry="150" class="orbit" transform="rotate(90 890 275)"/>
+  <g class="groove" font-size="83" filter="url(#lift)">
+    <text x="3" y="235" fill="#a9360c" stroke="#a9360c" stroke-width="15" stroke-linejoin="round">MURALI</text>
+    <text x="3" y="225" fill="#24201e" stroke="#fffaf4" stroke-width="10" stroke-linejoin="round">MURALI</text>
+    <text x="3" y="225" fill="#24201e" stroke="#f4772a" stroke-width="2" stroke-linejoin="round">MURALI</text>
+  </g>
 
+  <path d="M8 260 Q115 244 220 260" fill="none" stroke="#f4772a" stroke-width="7" stroke-linecap="round"/>
+  <text x="8" y="305" class="future" font-size="17" fill="#e45a17">CREATIVE DEVELOPER IN PROGRESS</text>
+  <text x="8" y="344" class="micro" font-size="12" fill="#8d7b6d">DESIGN  /  CODE  /  EXPERIMENT</text>
+</g>
+
+<!-- Glossy orbital object -->
+<g transform="translate(900 270)">
+  <ellipse rx="226" ry="90" fill="none" stroke="#f4772a" stroke-width="2" opacity=".34" transform="rotate(-27)"/>
+  <ellipse rx="198" ry="124" fill="none" stroke="#f4772a" stroke-width="2" opacity=".28" transform="rotate(48)"/>
+  <ellipse rx="170" ry="148" fill="none" stroke="#f4772a" stroke-width="1.5" opacity=".2" transform="rotate(90)"/>
+  <circle cy="10" r="123" fill="#e65b13" opacity=".18" filter="url(#soft)"/>
+  <circle r="112" fill="url(#orange)"/>
+  <ellipse cx="-31" cy="-49" rx="49" ry="21" fill="#fff" opacity=".43" transform="rotate(-27 -31 -49)"/>
+  <path d="M-79 -57 Q-47 -101 7 -96" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+  <circle cx="143" cy="-96" r="19" fill="url(#orange)"/>
+  <circle cx="-184" cy="87" r="12" fill="url(#orange)"/>
+  <circle cx="168" cy="130" r="8" fill="#ff9a4a"/>
   <g>
-    <circle cx="890" cy="265" r="112" fill="#e65b13" opacity=".16" filter="url(#shadow)"/>
-    <circle cx="890" cy="250" r="105" fill="url(#orange)"/>
-    <circle cx="890" cy="250" r="105" fill="url(#shine)"/>
-    <path d="M823 198 C850 156 911 147 949 183" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" opacity=".58"/>
-    <circle cx="1060" cy="185" r="20" fill="url(#orange)"/>
-    <circle cx="760" cy="355" r="13" fill="url(#orange)"/>
-    <circle cx="1012" cy="390" r="9" fill="#ff9a4a"/>
-    <circle cx="790" cy="120" r="7" fill="#ff9a4a"/>
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+    <circle cx="0" cy="-172" r="8" fill="#ed641e"/>
   </g>
+</g>
 
-  <g transform="translate(78 104)">
-    <text x="0" y="0" class="small" font-size="18" fill="#e65b13">HELLO, WORLD — I'M</text>
-    <text x="-3" y="118" class="display" font-size="100" fill="#171717">BALA</text>
-    <text x="-3" y="212" class="display" font-size="82" fill="#171717">MURALI</text>
-    <rect x="4" y="245" width="80" height="7" rx="3.5" fill="#f4772a"/>
-    <text x="4" y="292" font-family="Trebuchet MS, Arial, sans-serif" font-size="23" fill="#49433e">CREATIVE DEVELOPER IN PROGRESS</text>
-    <text x="4" y="334" font-family="Trebuchet MS, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#8c8178">DESIGN  ·  CODE  ·  EXPERIMENT</text>
-  </g>
-
-  <g>
-    <circle cx="1060" cy="185" r="5" fill="#fff">
-      <animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="760" cy="355" r="4" fill="#fff">
-      <animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1012" cy="390" r="4" fill="#fff">
-      <animate attributeName="opacity" values="1;.3;1" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0 890 250" to="360 890 250" dur="24s" repeatCount="indefinite"/>
-      <circle cx="890" cy="100" r="8" fill="#ff7a24"/>
-    </g>
-  </g>
+<g fill="#fff">
+  <circle cx="1043" cy="174" r="5"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="716" cy="363" r="4"><animate attributeName="opacity" values=".15;1;.15" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1070" cy="414" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.7s" repeatCount="indefinite"/></circle>
+</g>
 </svg>
