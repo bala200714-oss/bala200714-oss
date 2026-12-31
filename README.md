@@ -1,174 +1,106 @@
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:FFFFFF,60:FFF4EC,100:FF8A36&text=BALA%20MURALI&fontSize=58&fontColor=202124&fontAlignY=40&desc=CREATIVE%20DEVELOPER%20%20%7C%20%20FULL%20STACK%20ENGINEER&descSize=14&descColor=F97316&descAlignY=63&animation=fadeIn"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=F97316&center=true&vCenter=true&width=700&lines=I+Design.+I+Develop.+I+Create.;Building+Digital+Experiences.;Turning+Creative+Ideas+Into+Reality.;Full+Stack+%2B+Creative+Developer." />
-
-<br/><br/>
-
-<a href="https://github.com/bala200714-oss">
-<img src="https://img.shields.io/badge/GITHUB-BALA200714--OSS-202124?style=for-the-badge&logo=github&logoColor=white"/>
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=250&color=0:FFFFFF,45:FFF0E6,100:FF8733&text=BALA%20MURALI&fontSize=64&fontColor=202124&fontAlignY=42&desc=CREATIVE%20DEVELOPER%20%20✳%20%20FULL%20STACK%20ENGINEER&descSize=13&descColor=E96B20&descAlignY=65&animation=fadeIn"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2200&pause=700&color=F97316&center=true&vCenter=true&width=650&lines=Ideas+into+Interfaces.;Code+with+Creativity.;Building+Digital+Experiences.;Design.+Develop.+Experiment." /><br /><a href="https://my-portfolio-website-beta-beige.vercel.app">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-202124?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
+<a href="https://github.com/bala200714-oss?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-F97316?style=for-the-badge&logo=github&logoColor=white"/>
+</a><br /><br />
 
-<a href="https://my-portfolio-website-beta-beige.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-VISIT-F97316?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=bala200714-oss&label=PROFILE+VISITORS&color=F97316&style=flat-square"/></div>---
 
-<br/><br/>
+<div align="center">✳ THE CREATIVE SPACE
 
-<img src="https://komarev.com/ghpvc/?username=bala200714-oss&label=PROFILE+VIEWS&color=F97316&style=flat-square"/>
+Not just writing code. Creating experiences.
 
-</div>
+</div>Hey, I'm Bala Murali — a Full Stack and Creative Developer who enjoys combining technology, design and imagination to build digital experiences.
 
----
-
-<div align="center">
-
-## ✦ BEYOND THE CODE
-
-*Creativity meets technology.*
-
-</div>
-
-Hey! I'm **Bala Murali**, a Full Stack and Creative Developer passionate about building beautiful, functional and interactive digital experiences.
-
-I love transforming ideas into modern web applications with thoughtful design, smooth animations and meaningful functionality.
+I love experimenting with modern interfaces, smooth motion, creative interactions and functional applications.
 
 <details>
-<summary><b>More about me ↗</b></summary>
-
-- Building modern web experiences.
+<summary><b>✦ A LITTLE MORE ABOUT ME</b></summary>- Building modern and responsive websites.
 - Exploring full-stack development.
-- Interested in 3D websites and creative interactions.
-- Learning and experimenting with emerging technologies.
-- Focused on creating real-world projects.
+- Interested in creative UI and 3D-inspired web experiences.
+- Experimenting with new technologies.
+- Turning ideas into real-world projects.
 
-</details>
+</details>---
 
----
+<div align="center">✳ WHAT I DO
 
-## ✦ WHAT I CREATE
+Different ideas. One creative mindset.
 
-<table>
+</div><table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top">01 / WEB DEVELOPMENT
 
-### ◈ Web Experiences
-
-Modern, responsive and visually engaging websites.
+Building responsive, modern and visually engaging websites.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top">02 / FULL STACK DEVELOPMENT
 
-### ◈ Full Stack Apps
-
-Functional applications with frontend, backend and databases.
+Creating applications with frontend, backend and databases.
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top">03 / CREATIVE DEVELOPMENT
 
-### ◈ Creative Interfaces
-
-Interactive UI, motion and 3D-inspired experiences.
+Exploring motion, animations and immersive interfaces.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top">04 / DIGITAL EXPERIMENTS
 
-### ◈ Digital Solutions
-
-Turning practical ideas into useful applications.
+Testing ideas and turning concepts into useful solutions.
 
 </td>
 </tr>
-</table>
+</table>---
 
----
+<div align="center">✳ MY TECH UNIVERSE
 
-## ✦ TECHNOLOGY UNIVERSE
+Tools I use to bring ideas to life.
 
-<div align="center">
+<br /><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=light" /><br /><br />
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=light" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,mongodb,mysql&theme=light" /><br /><br />
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,netlify&theme=light" /></div>---
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,mongodb,mysql&theme=light" />
+<div align="center">✳ SELECTED CREATIONS
 
-<br/><br/>
+Every project is another experiment.
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,netlify&theme=light" />
+<br /><a href="https://github.com/bala200714-oss?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB%20PROJECTS-F97316?style=for-the-badge&logo=github&logoColor=white"/>
+</a><br /><br />
 
-</div>
+Explore my repositories to see the applications, experiments and digital experiences I'm developing.
 
----
+</div>---
 
-## ✦ SELECTED WORKS
+<div align="center">✳ GITHUB ACTIVITY
 
-<div align="center">
+Consistency creates progress.
 
-<a href="https://github.com/bala200714-oss?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-F97316?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<br /><img width="49%" src="https://github-readme-stats.vercel.app/api?username=bala200714-oss&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=F97316&icon_color=F97316&text_color=333333&rank_icon=github"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bala200714-oss&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=F97316&text_color=333333"/><br /><br />
 
-</div>
+<img width="85%" src="https://streak-stats.demolab.com?user=bala200714-oss&hide_border=true&background=FFFFFF&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=333333&dates=777777&currStreakNum=333333&sideNums=333333"/></div>---
 
-<br/>
+<div align="center">✳ CONTRIBUTION FLOW
 
-Explore my repositories to discover the applications, experiments and creative projects I'm building.
+<img src="https://raw.githubusercontent.com/bala200714-oss/bala200714-oss/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/></div>---
 
----
-
-## ✦ GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bala200714-oss&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=F97316&icon_color=F97316&text_color=333333&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bala200714-oss&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=F97316&text_color=333333"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=bala200714-oss&hide_border=true&background=FFFFFF&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=333333&dates=777777&currStreakNum=333333&sideNums=333333"/>
-
-</div>
-
----
-
-## ✦ MY CONTRIBUTION JOURNEY
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/bala200714-oss/bala200714-oss/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
-
-</div>
-
----
-
-## ✦ LET'S CONNECT
-
-<div align="center">
+<div align="center">✳ LET'S CONNECT
 
 <a href="https://github.com/bala200714-oss">
 <img src="https://img.shields.io/badge/GITHUB-202124?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/bala-murali-a7b360407/">
 <img src="https://img.shields.io/badge/LINKEDIN-F97316?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="https://my-portfolio-website-beta-beige.vercel.app">
-<img src="https://img.shields.io/badge/MY%20PORTFOLIO-FFFFFF?style=for-the-badge&logo=vercel&logoColor=F97316"/>
-</a>
+<img src="https://img.shields.io/badge/PORTFOLIO-FFF0E6?style=for-the-badge&logo=vercel&logoColor=F97316"/>
+</a><br /><br />
 
-<br/><br/>
+DESIGN WITH PURPOSE. BUILD WITH PASSION.
 
-### DESIGN WITH PURPOSE. BUILD WITH PASSION.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:FFF1E6,50:FFFFFF,100:F97316&section=footer"/>
-
-</div>
+<br /><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:FFF0E6,50:FFFFFF,100:FF8733&section=footer"/></div>
